@@ -1,16 +1,71 @@
-# React + Vite
+# 📚 Online Library System (React Project)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 🚀 Project Overview
+This is a React-based Online Library System built using Vite.  
+Users can browse books, view details, search, and add new books.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🛠️ Technologies Used
+- React (Vite)
+- React Router DOM
+- Redux Toolkit
+- CSS
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 📄 Features
 
-## Expanding the ESLint configuration
+### 🏠 Home Page
+- Displays categories like Fiction, Sci-Fi, etc.
+- Shows popular books
+- Navigation bar included
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 📚 Browse Books
+- View books by category
+- Search books by title or author
+- Dynamic routing
+
+### 📖 Book Details
+- Shows title, author, description, rating
+- Back button to Browse page
+
+### ➕ Add Book
+- Form to add new book
+- Uses Redux for state management
+- Form validation implemented
+
+### ❌ 404 Page
+- Handles invalid routes
+- Displays error message and link to Home
+
+---
+
+## ▶️ How to Run Project
+
+1. Clone repository:
+```
+git clone https://github.com/your-username/library-project.git
+```
+
+2. Install dependencies:
+```
+npm install
+```
+
+3. Run project:
+```
+npm run dev
+```
+
+---
+
+## 📌 Notes
+- node_modules folder is removed before submission
+- Project is built using Vite as required
+- Clean UI and responsive design implemented
+
+---
+
+## 👨‍💻 Author
+Niraj Patil
